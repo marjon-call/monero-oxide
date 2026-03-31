@@ -24,6 +24,7 @@ members = [
 
   "tests/no-std",
   "tests/verify-chain",
+  "tests/poc",
 ]
 
 # Always compile Monero (and a variety of dependencies) with optimizations

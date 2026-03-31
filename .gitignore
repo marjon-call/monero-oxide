@@ -1,3 +1,7 @@
 target
 
 .vscode
+
+docsGetter.py
+docs/
+nexus_build_result.yaml

@@ -922,6 +922,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "monero-oxide-poc"
+version = "0.1.0"
+dependencies = [
+ "curve25519-dalek",
+ "hex",
+ "monero-address",
+ "monero-base58",
+ "monero-borromean",
+ "monero-bulletproofs",
+ "monero-clsag",
+ "monero-ed25519",
+ "monero-io",
+ "monero-mlsag",
+ "monero-oxide",
+ "monero-primitives",
+ "rand_core",
+ "serde",
+ "serde_json",
+ "zeroize",
+]
+
+[[package]]
 name = "monero-oxide-verify-chain"
 version = "0.1.0"
 dependencies = [
